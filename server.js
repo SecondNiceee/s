@@ -10,8 +10,8 @@ const TELEGRAM_BOT_TOKEN = "8420130408:AAFOo4Gkz3dTAfPXE3sA-nrpjm9FenxifIs"
 const TELEGRAM_CHAT_ID = "-1003212760063"
 
 // === Constants ===
-const USER_AGENT = "Mozilla/5.0 (compatible; HealthChecker/1.0; https://help-for-sergey.onrender.com/)"
-const CHECK_URL = "https://expired-rsa-dv.ssl.com/"
+const USER_AGENT = "Mozilla/5.0 (compatible; HealthChecker/1.0; https://s-i62f.onrender.com/)"
+const CHECK_URL = "https://api.smartcardio.ru/ping"
 
 // === State ===
 let statusStore = {
